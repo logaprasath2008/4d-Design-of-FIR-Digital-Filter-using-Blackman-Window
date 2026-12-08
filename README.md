@@ -60,11 +60,9 @@ title('Frequency Response of FIR LPF using Bartlett Window');
 
 # MANUAL CALCULATION:
 
-<img width="911" height="1599" alt="image" src="https://github.com/user-attachments/assets/4403c08d-69ae-4b68-b9ed-07422b9f46ea" />
+<img width="1053" height="1600" alt="image" src="https://github.com/user-attachments/assets/b7997c0a-71f1-44a6-8514-d672b4c3566b" />
 
-<img width="962" height="1600" alt="image" src="https://github.com/user-attachments/assets/652502c7-f1e2-423f-9c48-80f941ba4ca5" />
-
-<img width="1049" height="1600" alt="image" src="https://github.com/user-attachments/assets/a58764ca-f18f-408d-9582-fd9e0479709e" />
+<img width="865" height="1600" alt="image" src="https://github.com/user-attachments/assets/7e5cbc66-b0dc-4af4-836d-57951d09b2c1" />
 
 
 # OUTPUT: 
