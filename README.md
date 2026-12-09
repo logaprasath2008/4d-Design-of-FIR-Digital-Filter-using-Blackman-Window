@@ -68,6 +68,9 @@ title('Frequency Response of FIR LPF using Bartlett Window');
 # OUTPUT: 
 
 
+![Uploading image.png…]()
+
+
 # RESULT: 
 
 Thus design of low pass FIR digital filter using-Blackman-Window waveforms were plotted and output was verified.
